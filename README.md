@@ -1,7 +1,7 @@
 # ✈️ Flight Delay Prediction Using Machine Learning
 Dashboard Link : https://sprightly-cendol-12f057.netlify.app/
 
-Google colab Link : https://colab.research.google.com/drive/1W_VmdBFwIUUmPnizP1J-LCZx8VgUv3DM
+Google colab Link : https://colab.research.google.com/drive/1W_VmdBFwIUUmPnizP1J-LCZx8VgUv3DM?usp=sharing
 ## 📌 Project Overview
 
 Flight delays are a major challenge in the aviation industry. They can affect passengers, airlines, airport operations and overall travel planning.
